@@ -13,17 +13,17 @@
 </g>
 <g opacity="1">
   <text x="18" y="88" class="key">Prev</text>
-  <text x="108" y="88" class="val">TODO: your last role / what you were doing before</text>
+  <text x="108" y="88" class="val">Jr. Data Eng. Intern @ ITS India · Power BI, Synapse</text>
   
 </g>
 <g opacity="1">
   <text x="18" y="114" class="key">Stack</text>
-  <text x="108" y="114" class="val">TODO: e.g. Python · TypeScript · React · Docker</text>
+  <text x="108" y="114" class="val">Python · Power BI · DAX · Azure Synapse · scikit-learn</text>
   
 </g>
 <g opacity="1">
   <text x="18" y="140" class="key">Highlights</text>
-  <text x="108" y="140" class="val">TODO: e.g. Shipped X · Contributed to Y · Learned Z</text>
+  <text x="108" y="140" class="val">7 Power BI reports · 86.67% NLP model · OCI Certified</text>
   
 </g>
 </svg>
