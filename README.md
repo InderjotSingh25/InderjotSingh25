@@ -1,6 +1,6 @@
 <div align="center">
 
-<h3>**Contributions**</h3>
+## Contributions
 <img src="./contrib-heatmap.svg" width="860" />
 
 <br><br>
