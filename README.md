@@ -74,7 +74,7 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
 
 <p align="center"> Basketball ·  Beatboxing ·  Video games ·  English, Hindi, Punjabi, Japanese (moderate)</p>
 
-## 🤝 Let’s Connect
+##  Let’s Connect
 
 <p align="center">
   <a href="https://linkedin.com/in/inderjotsingh25"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
