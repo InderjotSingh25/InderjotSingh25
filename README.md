@@ -36,16 +36,26 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
 ##  Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=39d353" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge" alt="SQL">
-  <img src="https://img.shields.io/badge/Power_BI-161b22?style=for-the-badge" alt="Power BI">
-  <img src="https://img.shields.io/badge/DAX-161b22?style=for-the-badge" alt="DAX">
-  <img src="https://img.shields.io/badge/Power_Query-161b22?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI">
+  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/DAX-E8710A?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/Data_Analysis-8250DF?style=for-the-badge" alt="Data Analysis">
   <br>
-  <img src="https://img.shields.io/badge/Azure_Synapse-161b22?style=for-the-badge" alt="Azure Synapse">
-  <img src="https://img.shields.io/badge/Snowflake-161b22?style=for-the-badge&logo=snowflake&logoColor=39d353" alt="Snowflake">
-  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=39d353" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=39d353" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake">
+  <br>
+  <img src="https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge" alt="Azure Synapse">
+  <img src="https://img.shields.io/badge/SQL%2FMySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL/MySQL">
+  <img src="https://img.shields.io/badge/ETL_Pipelines-0F766E?style=for-the-badge" alt="ETL Pipelines">
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark">
+  <br>
+  <img src="https://img.shields.io/badge/Analytical_Research-BE185D?style=for-the-badge" alt="Analytical Research">
+  <img src="https://img.shields.io/badge/JavaScript_(basic)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript (basic)">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva">
+  <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge" alt="Microsoft Office">
 </p>
 
 ##  Certifications
