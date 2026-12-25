@@ -17,7 +17,7 @@
 
 <h3 align="center"><code>inder@github ~ $ cat about.md</code></h3>
 
-Hi, I'm **Inderjot** 👋 a Computer Science student at **MIT-ADT University, Pune** (class of 2028) who likes turning messy data into dashboards people can actually use.
+Hi, I'm **Inderjot Singh Matharoo**  a Computer Science student at **MIT-ADT University, Pune** (class of 2028) who likes turning messy data into dashboards people can actually use.
 
 As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics platform on Azure Synapse for the **Madhya Pradesh Forest Department**.
 
