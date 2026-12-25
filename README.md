@@ -15,17 +15,17 @@
 
 </div>
 
-<h3 align="center"><code>inder@github ~ $ cat about.md</code></h3>
+## 👨‍💻 About Me
 
-Hi, I'm **Inderjot Singh Matharoo**  a Computer Science student at **MIT-ADT University, Pune** (class of 2028) who likes turning messy data into dashboards people can actually use.
+Hi, I'm **Inderjot Singh Matharoo** 👋, a Computer Science student at **MIT-ADT University, Pune** (class of 2028) who likes turning messy data into dashboards people can actually use.
 
 As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics platform on Azure Synapse for the **Madhya Pradesh Forest Department**.
 
 - 🔭 **Up to:** building data and machine learning projects
 - 🌱 **Learning:** data analytics and big data
-- 🎯 **Looking for:** data engineering and data analytics internships
+- 💼 **Looking for:** data engineering and data analytics internships
 
-<h3 align="center"><code>inder@github ~ $ ls projects/</code></h3>
+## 🚀 Featured Projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -33,7 +33,7 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
 | 🐦 [**Tweet Topic Classification**](https://github.com/InderjotSingh25/twitter-topic-classification-pattern-mining) | Sorts tweets into 5 topics with a hybrid TF-IDF + SVM model (**86.67% test accuracy**, 300 cleaned tweets), plus pattern mining | Python, scikit-learn, Power BI |
 | ✈️ [**Indian Airlines Dashboard**](https://github.com/InderjotSingh25/indian-airlines-dashboard) | Compares Indian airlines and domestic routes using DGCA statistics | Power BI, Power Query, DAX |
 
-<h3 align="center"><code>inder@github ~ $ ./skills.sh</code></h3>
+## 🛠️ Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=39d353" alt="Python">
@@ -48,7 +48,7 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
   <img src="https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=39d353" alt="Jupyter">
 </p>
 
-<h3 align="center"><code>inder@github ~ $ cat certifications.txt</code></h3>
+## 📜 Certifications
 
 - Oracle Cloud Infrastructure 2025 Foundations Associate (98%)
 - Introduction to Big Data, UC San Diego (Coursera)
@@ -56,13 +56,15 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
 - Google data analytics courses (Coursera)
 - Getting Started with AWS IoT
 
-<h3 align="center"><code>inder@github ~ $ ./beyond_code.sh</code></h3>
+## 🎯 Beyond Code
 
 <p align="center">🏀 Basketball · 🎤 Beatboxing · 🎮 Video games · 🗣️ English, Hindi, Punjabi, Japanese (moderate)</p>
 
-<h3 align="center"><code>inder@github ~ $ ./connect.sh</code></h3>
+## 🤝 Let’s Connect
 
 <p align="center">
   <a href="https://linkedin.com/in/inderjotsingh25"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:inderjotsingh837@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
+</p>
   <a href="mailto:inderjotsingh837@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
 </p>
