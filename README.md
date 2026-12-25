@@ -72,5 +72,4 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
   <a href="https://linkedin.com/in/inderjotsingh25"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:inderjotsingh837@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
 </p>
-  <a href="mailto:inderjotsingh837@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
-</p>
+  
