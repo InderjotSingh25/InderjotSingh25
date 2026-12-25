@@ -52,7 +52,7 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark">
   <br>
   <img src="https://img.shields.io/badge/Analytical_Research-BE185D?style=for-the-badge" alt="Analytical Research">
-  <img src="https://img.shields.io/badge/JavaScript_(basic)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript (basic)">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript (basic)">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva">
   <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge" alt="Microsoft Office">
