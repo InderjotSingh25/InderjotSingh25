@@ -51,10 +51,16 @@ As a **Jr. Data Engineer Intern at ITS India**, I built a Power BI analytics pla
 ##  Certifications
 
 - Oracle Cloud Infrastructure 2025 Foundations Associate (98%)
-- Introduction to Big Data, UC San Diego (Coursera)
-- AI For Everyone, DeepLearning.AI (Coursera)
-- Google data analytics courses (Coursera)
-- Getting Started with AWS IoT
+- Deloitte Australia Technology Job Simulation (Forage)
+- Getting Started with AWS IoT (AWS Training & Certification)
+- NISM Securities Markets Primer & Financial Literacy Course (NISM/SEBI)
+- Python 3.4.3 Training & Certification (IIT Bombay Spoken Tutorial)
+- AI For Everyone (DeepLearning.AI, Coursera)
+- Introduction to Big Data (UC San Diego, Coursera)
+- Google Data Analytics courses (Coursera):
+  - Foundations: Data, Data, Everywhere
+  - Ask Questions to Make Data-Driven Decisions
+  - Prepare Data for Exploration
 
 ##  Beyond Code
 
