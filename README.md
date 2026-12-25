@@ -5,7 +5,6 @@
 
 <br><br>
 
-<h3><code>inder@github ~ $ whoami</code></h3>
 <table>
   <tr>
     <td valign="top"><img src="./ascii-portrait.svg" width="370" /></td>
